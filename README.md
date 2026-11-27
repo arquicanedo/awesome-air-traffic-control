@@ -42,6 +42,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [ATC Simulator 2](https://www.atcsimulator.com/) - Standalone TRACON simulator for Windows, used at universities in the United States.
 - [ATC-SIM](https://atc-sim.com/) - Browser-based approach control at major international airports, with adjustable difficulty and wind.
 - [Endless ATC](https://store.steampowered.com/app/666610/Endless_ATC/) - Approach control at nine real-world airports, with wind, wake turbulence, go-arounds and pilot speech.
+- [Expedite Climb](https://expediteclimb-us.firebaseapp.com/) - Browser-based en-route and approach control at Denver and Miami, with voice control.
 - [Flight Level](https://store.steampowered.com/app/2105450/Flight_Level/) - Area and approach control with built-in airspace and scenario editors, made by radar controllers.
 - [Global ATC Simulator](https://store.steampowered.com/app/270830/Global_ATC_Simulator/) - Tower, approach and departure control at close to 14,000 airports, using the NavDataPro database.
 - [Heathrow Air Traffic Control](https://bbcmicro.co.uk/game.php?id=1373) - Bring aircraft in to land at Heathrow, in a 1984 BBC Micro game playable in the browser.
