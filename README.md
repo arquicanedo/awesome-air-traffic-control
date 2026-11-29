@@ -24,6 +24,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 
 ### Open source
 
+- [ATC Scenario Generator](https://github.com/soitirakis/atc-scenario-generator) - Browser-based en-route radar training simulator that builds scenarios and injects for a chosen country, sector and traffic level on real AIP data, starting with Romania's Bucharest ACC.
 - [ATC-pie](https://sourceforge.net/projects/atc-pie/) - Simulation with solo, multiplayer and teacher-student sessions, connecting to FGMS and FSD networks and integrating with FlightGear.
 - [Auto Traffic Control](https://auto-traffic-control.com/) - Game played by writing a program that safely manages the airspace above two airports.
 - [Co-ATC](https://github.com/yegors/co-atc) - Simulator that uses local SDRs for ADS-B telemetry and VHF comms, with optional AI capabilities.
