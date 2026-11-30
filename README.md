@@ -28,6 +28,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [ATC-pie](https://sourceforge.net/projects/atc-pie/) - Simulation with solo, multiplayer and teacher-student sessions, connecting to FGMS and FSD networks and integrating with FlightGear.
 - [Auto Traffic Control](https://auto-traffic-control.com/) - Game played by writing a program that safely manages the airspace above two airports.
 - [Co-ATC](https://github.com/yegors/co-atc) - Simulator that uses local SDRs for ADS-B telemetry and VHF comms, with optional AI capabilities.
+- [omniatc](https://github.com/SOF3/omniatc) - Radar ATC simulator written in Rust, playable in the browser or on Windows, macOS and Linux.
 - [openScope](https://www.openscope.co/) - Browser-based radar simulator with community-contributed airports.
 - [TRACS](https://github.com/denimchickensoft/TRACS/) - Desktop control suite for DCS World multiplayer servers, with approach, carrier, air intercept and air battle manager scopes.
 - [Vice](https://pharr.org/vice/) - Simulation of the STARS system for TRACON and the ERAM system for enroute, with single-player and multi-controller modes.
@@ -38,10 +39,12 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [Air Traffic Greenlight](https://store.steampowered.com/app/1861880/Air_Traffic_Greenlight/) - Control aircraft where radar coverage is limited, across 12 cities and 25 airports built on real elevation data.
 - [Airflow](https://store.steampowered.com/app/1693800/Airflow/) - Approach control at Seattle ARTCC in early access, with Salt Lake City as a separate region.
 - [Airport Madness 3D](https://store.steampowered.com/app/445770/Airport_Madness_3D/) - Tower control from a 3D tower cab, with airport layouts and terrain built from real-world data.
+- [Airside ATC](https://airsideatc.com/) - Tower and ground control at any airport in Microsoft Flight Simulator 2024, by voice or by click.
 - [Airwave](https://arwv.cc/) - Open-world sim covering approach, departure, tower and ground at any airport, with voice control and multiplayer, in alpha.
 - [Approach Control (Remastered)](https://bigfatsimulations.com/game/approachcontrolremastered) - Approach control across 10 radar sectors with ICAO separation and wake turbulence spacing, designed by real-world controllers, with voice recognition on PC and Mac.
 - [ATC Simulator 2](https://www.atcsimulator.com/) - Standalone TRACON simulator for Windows, used at universities in the United States.
 - [ATC-SIM](https://atc-sim.com/) - Browser-based approach control at major international airports, with adjustable difficulty and wind.
+- [ATC7700](https://atc7700.com/) - Browser-based approach and ground control at 23 airports, with real incidents rebuilt as missions.
 - [Endless ATC](https://store.steampowered.com/app/666610/Endless_ATC/) - Approach control at nine real-world airports, with wind, wake turbulence, go-arounds and pilot speech.
 - [Expedite Climb](https://expediteclimb-us.firebaseapp.com/) - Browser-based en-route and approach control at Denver and Miami, with voice control.
 - [Flight Level](https://store.steampowered.com/app/2105450/Flight_Level/) - Area and approach control with built-in airspace and scenario editors, made by radar controllers.
@@ -53,6 +56,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [MultiScope](https://store.steampowered.com/app/4832540/MultiScope_Air_Traffic_Control/) - Approach control at Amsterdam Schiphol, with push-to-talk voice recognition on Windows.
 - [ProjectATC](https://www.projectatc.com/) - Browser-based simulator with five connected positions from clearance through approach, at ten US airports.
 - [Radar Identified](https://radar-identified.com/) - Enroute control across five German and four US Northeast sectors, for Windows and macOS.
+- [radarcontrol.io](https://radarcontrol.io/) - Browser-based simulation of real center, TRACON and tower airspaces, controlled by typing ATC commands or by writing JavaScript.
 - [SECTOR.mx](https://sector.mx) - Approach and enroute control in Mexican and US airspace, with Spanish and English voice control.
 - [Skybound ATC](https://etellal.itch.io/skybound-atc) - Browser-based approach control with ILS procedures and emergencies, at airports including St. Barth, Hamburg and Heathrow.
 - [Tower! Simulator 3](https://store.steampowered.com/app/2176130/Tower_Simulator_3/) - Tower control from a 3D tower cab across eleven airports, with voice recognition and multiplayer splitting ground, tower and departure.
