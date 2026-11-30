@@ -59,6 +59,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [radarcontrol.io](https://radarcontrol.io/) - Browser-based simulation of real center, TRACON and tower airspaces, controlled by typing ATC commands or by writing JavaScript.
 - [SECTOR.mx](https://sector.mx) - Approach and enroute control in Mexican and US airspace, with Spanish and English voice control.
 - [Skybound ATC](https://etellal.itch.io/skybound-atc) - Browser-based approach control with ILS procedures and emergencies, at airports including St. Barth, Hamburg and Heathrow.
+- [Terminal Approach Control Replay](https://hmisimulations.com/terminal-approach-control-replay) - Terminal radar control driven by recorded real-world flights and weather at Las Vegas, Portland, Mumbai and Madrid, on STARS-style and ICAO-style scopes, for Windows.
 - [Tower! Simulator 3](https://store.steampowered.com/app/2176130/Tower_Simulator_3/) - Tower control from a 3D tower cab across eleven airports, with voice recognition and multiplayer splitting ground, tower and departure.
 - [TWRCTRL](https://twrctrl.com/) - Browser-based tower and ground control, from pushback and taxi through takeoff, landing and vacating, with clearances typed into a radio field.
 - [Unmatched Air Traffic Control](https://play.google.com/store/apps/details?id=com.vector3d.uatc) - Guide aircraft to landing, parking and takeoff at a busy airport, on Android and Windows.
