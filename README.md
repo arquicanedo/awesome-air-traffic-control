@@ -17,6 +17,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [Network controller clients](#network-controller-clients)
 - [Research](#research)
 - [Tools and data](#tools-and-data)
+  - [Speech recognition](#speech-recognition)
 - [Training and reference](#training-and-reference)
 - [Related lists](#related-lists)
 
@@ -107,6 +108,14 @@ Simulators and environments built for studying the air traffic system rather tha
 - [runways-in-use](https://github.com/L13w/runways-in-use) - Parses D-ATIS to determine active runway configurations at US airports, available via API.
 - [SimAware TRACON](https://github.com/vatsimnetwork/simaware-tracon-project) - Updated TRACON boundaries for SimAware.
 - [traffic](https://github.com/xoolive/traffic) - Toolbox for processing and analysing air traffic data from ADS-B sources and EUROCONTROL DDR files.
+
+### Speech recognition
+
+- [ATCO2 corpus](https://www.atco2.org/data) - Air traffic control speech collected from public radio channels for speech recognition and language understanding research: a 4-hour manually transcribed test set with tagged callsigns, commands and values (1 hour free), and 5,281 hours of pseudo-transcribed speech.
+- [ATCOSIM](https://www.spsc.tugraz.at/databases-and-tools/atcosim-air-traffic-control-simulation-speech-corpus.html) - Ten hours of controller speech recorded during real-time ATC simulations, with orthographic transcriptions, from Graz University of Technology and the Eurocontrol Experimental Centre.
+- [OpenATC ATC-ASR 110M](https://huggingface.co/srinath-exe/openatc-asr-110m) - NVIDIA Parakeet TDT-CTC 110M fine-tuned on air traffic control speech (callsigns, phonetic letters, grouped numbers, phraseology), exported to run offline in the browser and on phones.
+- [UWB-ATCC](https://lindat.mff.cuni.cz/repository/xmlui/handle/11858/00-097C-0000-0001-CCA1-0) - Twenty hours of recorded communication between air traffic controllers and pilots, manually transcribed and labelled with the speaker's role, from the University of West Bohemia.
+- [Whisper Large v3 fine-tuned for ATC](https://huggingface.co/jacktol/whisper-large-v3-finetuned-for-ATC) - OpenAI's Whisper Large v3 fine-tuned on air traffic control communications, for short transmissions between pilots and controllers.
 
 ## Training and reference
 
