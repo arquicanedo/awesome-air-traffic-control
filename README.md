@@ -29,6 +29,7 @@ Entries are alphabetical within each section. The ordering is not a ranking, and
 - [Auto Traffic Control](https://auto-traffic-control.com/) - Game played by writing a program that safely manages the airspace above two airports.
 - [Co-ATC](https://github.com/yegors/co-atc) - Simulator that uses local SDRs for ADS-B telemetry and VHF comms, with optional AI capabilities.
 - [omniatc](https://github.com/SOF3/omniatc) - Radar ATC simulator written in Rust, playable in the browser or on Windows, macOS and Linux.
+- [OpenATC](https://github.com/Srinath-exe/OpenSkyATC) - Ground, tower and approach control by voice at San Francisco, New York JFK, Paris, Dubai, Singapore and Tokyo, in the browser or on Android, with the speech models running on the device.
 - [openScope](https://www.openscope.co/) - Browser-based radar simulator with community-contributed airports.
 - [TRACS](https://github.com/denimchickensoft/TRACS/) - Desktop control suite for DCS World multiplayer servers, with approach, carrier, air intercept and air battle manager scopes.
 - [Vice](https://pharr.org/vice/) - Simulation of the STARS system for TRACON and the ERAM system for enroute, with single-player and multi-controller modes.
