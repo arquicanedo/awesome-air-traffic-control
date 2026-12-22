@@ -8,6 +8,8 @@ Out of scope: flight simulators and pilot-side add-ons, flight trackers, and air
 
 Entries are alphabetical within each section. The ordering is not a ranking, and there are no ratings, prices, or maintenance-status labels here on purpose.
 
+Maintained by the author of SECTOR.mx, which is listed under the same rules as everything else.
+
 ## Contents
 
 - [Simulators](#simulators)
