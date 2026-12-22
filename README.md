@@ -127,7 +127,10 @@ Simulators and environments built for studying the air traffic system rather tha
 ## Related lists
 
 - [atmdata](https://open-aviation.github.io/atmdata/) - Curated index of air traffic management data sources and tools.
+- [awesome-aviation](https://github.com/arrangedbits/awesome-aviation) - General aviation resources, from learning to fly to simulation and careers.
+- [awesome-flying](https://github.com/bauidch/awesome-flying) - Flying and aviation tools.
 - [awesome-vatsim](https://github.com/Epse/awesome-vatsim) - Open source projects for the VATSIM network.
+- [open-source-aviation](https://github.com/lucianosrp/open-source-aviation) - Open source aviation projects and data.
 
 ## Contributing
 
