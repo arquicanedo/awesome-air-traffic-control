@@ -39,8 +39,6 @@ Maintained by the author of SECTOR.mx, which is listed under the same rules as e
 
 ### Proprietary
 
-- [ATC Radar Simulator](https://atcradarsimulator.com/) - Browser-based approach control at 30 real airports, with spoken pilot read-backs, step-by-step training missions and a version made for phones.
-- [ATC Tower Simulator](https://atcradarsimulator.com/tower-simulator) - Browser-based tower and ground control in 3D at 17 real airports, with flight strips, a ground radar and spoken radio calls.
 - [ACS Simulator](https://acs-simulator.github.io/acs-simulator/) - Area control in the sectors of Roma ACC and Milano ACC, in Italian, played in the browser or downloaded for macOS, Windows and Linux.
 - [Air Traffic Greenlight](https://store.steampowered.com/app/1861880/Air_Traffic_Greenlight/) - Control aircraft where radar coverage is limited, across 12 cities and 25 airports built on real elevation data.
 - [Airflow](https://store.steampowered.com/app/1693800/Airflow/) - Approach control at Seattle ARTCC in early access, with Salt Lake City as a separate region.
@@ -48,7 +46,9 @@ Maintained by the author of SECTOR.mx, which is listed under the same rules as e
 - [Airside ATC](https://airsideatc.com/) - Tower and ground control at any airport in Microsoft Flight Simulator 2024, by voice or by click.
 - [Airwave](https://arwv.cc/) - Open-world sim covering approach, departure, tower and ground at any airport, with voice control and multiplayer, in alpha.
 - [Approach Control (Remastered)](https://bigfatsimulations.com/game/approachcontrolremastered) - Approach control across 10 radar sectors with ICAO separation and wake turbulence spacing, designed by real-world controllers, with voice recognition on PC and Mac.
+- [ATC Radar Simulator](https://atcradarsimulator.com/) - Browser-based approach control at 30 real airports, with spoken pilot read-backs, step-by-step training missions and a version made for phones.
 - [ATC Simulator 2](https://www.atcsimulator.com/) - Standalone TRACON simulator for Windows, used at universities in the United States.
+- [ATC Tower Simulator](https://atcradarsimulator.com/tower-simulator) - Browser-based tower and ground control in 3D at 17 real airports, with flight strips, a ground radar and spoken radio calls.
 - [ATC-SIM](https://atc-sim.com/) - Browser-based approach control at major international airports, with adjustable difficulty and wind.
 - [ATC7700](https://atc7700.com/) - Browser-based approach and ground control at 23 airports, with real incidents rebuilt as missions.
 - [Endless ATC](https://store.steampowered.com/app/666610/Endless_ATC/) - Approach control at nine real-world airports, with wind, wake turbulence, go-arounds and pilot speech.
