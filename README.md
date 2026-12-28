@@ -72,6 +72,7 @@ Maintained by the author of SECTOR.mx, which is listed under the same rules as e
 - [vectorheavy](https://vectorheavy.com/play) - Free browser-based ATC simulator.
 - [VoiceATC Simulator](https://store.steampowered.com/app/3529560/VoiceATC_Simulator/) - Arrival and departure traffic by voice or by clicking aircraft labels, with local speech recognition and Navigraph AIRAC support.
 - [Xavius Air Traffic Control Center](http://www.xavius.com/atcc.html) - Approach and enroute radar sectors in the New York, Chicago and Los Angeles facilities.
+- [Zulu Shift](https://zulushift.com/) - Browser-based Heathrow delivery, ground, tower and director positions plus UK terminal and area control, by voice or mouse, with AI controllers working the other seats.
 
 ## Arcade and strategy games
 
