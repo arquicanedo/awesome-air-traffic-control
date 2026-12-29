@@ -17,6 +17,7 @@ Maintained by the author of SECTOR.mx, which is listed under the same rules as e
   - [Proprietary](#proprietary)
 - [Arcade and strategy games](#arcade-and-strategy-games)
 - [Network controller clients](#network-controller-clients)
+- [Scenario builders](#scenario-builders)
 - [Research](#research)
 - [Tools and data](#tools-and-data)
   - [Speech recognition](#speech-recognition)
@@ -34,8 +35,10 @@ Maintained by the author of SECTOR.mx, which is listed under the same rules as e
 - [omniatc](https://github.com/SOF3/omniatc) - Radar ATC simulator written in Rust, playable in the browser or on Windows, macOS and Linux.
 - [OpenATC](https://github.com/Srinath-exe/OpenSkyATC) - Ground, tower and approach control by voice at San Francisco, New York JFK, Paris, Dubai, Singapore and Tokyo, in the browser or on Android, with the speech models running on the device.
 - [openScope](https://www.openscope.co/) - Browser-based radar simulator with community-contributed airports.
+- [SaunaSim](https://saunasim.com) - Simulated ATC sessions for training controllers, on the VATSIM sweatbox server or private FSD servers.
 - [TRACS](https://github.com/denimchickensoft/TRACS/) - Desktop control suite for DCS World multiplayer servers, with approach, carrier, air intercept and air battle manager scopes.
 - [Vice](https://pharr.org/vice/) - Simulation of the STARS system for TRACON and the ERAM system for enroute, with single-player and multi-controller modes.
+- [YAAT](https://github.com/leftos/yaat) - Instructor desktop client for VATSIM controller training, with simulated traffic worked in CRC, for Windows, macOS and Linux.
 
 ### Proprietary
 
@@ -94,6 +97,16 @@ Software for controlling on live virtual networks rather than against simulated 
 - [EuroScope](https://www.euroscope.hu/wp/) - VATSIM radar scope, extensible through plugins.
 - [vatSys](https://virtualairtrafficsystem.com/) - Controller client for VATSIM, modeled on the Eurocat/TopSky ATC system.
 - [VRC](https://vrc.rosscarlson.dev/) - Radar client for VATSIM, designed for multi-monitor setups.
+
+## Scenario builders
+
+Tools that write training scenarios for another simulator or radar client to run.
+
+- [CRC Sweatbox Builder](https://github.com/GrandpaRex/crc-sweatbox-builder) - Web app for building vNAS ATCTrainer training scenarios from traffic rules, flown in CRC on the sweatbox servers.
+- [sb_scenario_generator](https://github.com/frazerxyz/sb_scenario_generator) - EuroScope sweatbox scenario generator for VATSIM, written in Rust, for Windows.
+- [Sweatbox Builder](https://github.com/FlyingfrogFR/Sweatbox-Builder) - Desktop app for building EuroScope sweatbox training scenarios, with rule-based traffic generation, SimBrief and VATSIM import, and .scn export.
+- [Sweatbox Scenario Generator (SSG)](https://www.creativeshrimp.dev/products/ssg.html) - Desktop app that creates vNAS sweatbox scenarios using live FAA SWIM data for flight plans, callsigns and routing.
+- [sweatbox-scenario-generator](https://github.com/lilymeoww/sweatbox-scenario-generator) - Generates EuroScope files for aerodrome control training sessions on the sweatbox.
 
 ## Research
 
